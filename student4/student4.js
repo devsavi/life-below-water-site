@@ -30,9 +30,10 @@
   ];
 
   grid.innerHTML = items.map(function (item, i) {
+    var thumbnail = item.img + "?auto=compress&cs=tinysrgb&w=700&h=500&fit=crop&q=75";
     return [
       '<button class="thumb" type="button" data-index="' + i + '" aria-label="Open extended view: ' + item.title + '">',
-      '<img src="' + item.img + '" alt="' + item.caption + '" loading="lazy">',
+      '<img src="' + thumbnail + '" alt="' + item.caption + '" loading="lazy" decoding="async" width="700" height="500">',
       '<span class="thumb__caption">',
       '<span class="thumb__tag">' + item.tag + "</span>",
       '<span class="thumb__title">' + item.title + "</span>",
@@ -54,7 +55,7 @@
   function show(index) {
     currentIndex = (index + items.length) % items.length;
     var item = items[currentIndex];
-    image.src = item.img;
+    image.src = item.img + "?auto=compress&cs=tinysrgb&w=1400&h=1000&fit=crop&q=80";
     image.alt = item.caption;
     title.textContent = item.title;
     caption.textContent = item.caption;
