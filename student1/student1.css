@@ -53,28 +53,6 @@
   font-size: 15px;
 }
 
-.splash__members-label {
-  margin: 0 0 10px;
-  font-size: 10px;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: rgba(45, 212, 191, 0.8);
-}
-
-.splash__members {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 24px;
-  list-style: none;
-  padding: 0;
-  margin: 0 0 40px;
-  font-size: 12px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: #9fb7bd;
-}
-
 .loader {
   height: 2px;
   width: 260px;
