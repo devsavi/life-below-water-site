@@ -1,0 +1,149 @@
+                                                                      
+
+body {
+  margin: 0;
+  background: #f7f5f0;
+  color: #1b2b33;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #d9d3c7;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #6b7a80;
+}
+
+.top a {
+  color: #0b3c49;
+  text-decoration: none;
+}
+
+.top a:hover {
+  text-decoration: underline;
+}
+
+.kicker {
+  margin: 40px 0 8px;
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #2b8a7d;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 2.6rem;
+  line-height: 1.1;
+  margin: 0 0 16px;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 1.4rem;
+  margin: 40px 0 12px;
+}
+
+p {
+  font-size: 15px;
+  color: #3c4c53;
+}
+
+nav.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 0;
+}
+
+nav.jump a {
+  border: 1px solid #cfc8b9;
+  border-radius: 2px;
+  padding: 6px 12px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #1b2b33;
+  text-decoration: none;
+}
+
+nav.jump a:hover {
+  border-color: #2b8a7d;
+  color: #2b8a7d;
+}
+
+ol.tasks {
+  list-style: none;
+  counter-reset: t;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+ol.tasks li {
+  counter-increment: t;
+  position: relative;
+  padding: 14px 0 14px 44px;
+  border-bottom: 1px solid #e3ded2;
+  font-size: 14px;
+}
+
+ol.tasks li::before {
+  content: "0" counter(t);
+  position: absolute;
+  left: 0;
+  top: 14px;
+  font-family: Georgia, serif;
+  font-size: 1.1rem;
+  color: #2b8a7d;
+}
+
+ul.pages {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+ul.pages li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e3ded2;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+ul.pages a {
+  color: #0b3c49;
+}
+
+ul.pages code {
+  font-size: 12px;
+  color: #6b7a80;
+}
+
+.foot {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid #d9d3c7;
+  font-size: 12px;
+  color: #6b7a80;
+}
+
+.foot a {
+  color: #0b3c49;
+}
